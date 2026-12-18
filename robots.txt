@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://afirst.co.jp/sitemap.xml
