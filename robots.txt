@@ -1,4 +1,13 @@
 User-agent: *
 Allow: /
+# 旧サイト（WordPress）の内部ファイル・自動生成URL
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: /wp-admin/
+Disallow: /wp-json/
+Disallow: /search/
+Disallow: /feed/
+Disallow: /*/feed/
+Disallow: /xmlrpc.php
 
 Sitemap: https://afirst.co.jp/sitemap.xml
